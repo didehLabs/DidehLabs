@@ -1,272 +1,88 @@
-import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 
-const ABOUT_IMG =
-  'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80'
-
-const team = [
-  {
-    id: 1,
-    initials: 'JO',
-    name: 'Jedidiah Okon',
-    role: 'Founder & Full-Stack Engineer',
-    bio: "I lead the engineering behind the systems didehLabs designs and builds. My work spans healthcare, fintech and education products, with a focus on turning operational needs into reliable software.",
-    years: '4+',
-    specialty: 'Systems Engineering',
-    portfolio: 'https://jedidiahokon.netlify.app',
-    email: 'hello@didehlabs.com.ng',
-  },
-  {
-    id: 2,
-    image: '/waris.png',
-    name: 'Derojuu',
-    role: 'Full-Stack Engineer & Product Builder',
-    bio: "Odumbo Abdulwaris builds and develops digital products, taking ideas through implementation with attention to reliability, performance and practical value.",
-    years: '4+',
-    specialty: 'Product Engineering',
-    portfolio: 'https://derojuu-portfolio.vercel.app',
-    email: 'odumboabdulwaris@gmail.com',
-  },
-  {
-    id: 3,
-    initials: 'UX',
-    name: 'Creative Partner',
-    role: 'UI/UX & Frontend Lead',
-    bio: 'Shapes clear, usable interfaces and user journeys, translating product and operational requirements into thoughtful digital experiences.',
-    years: '4+',
-    specialty: 'Experience Design',
-    portfolio: '#',
-    email: 'hello@didehlabs.com.ng',
-  },
-]
+const FOUNDER_IMAGE =
+  'https://res.cloudinary.com/yddlhx8a/image/upload/v1798672429/profile_pic.jpg'
 
 const About = () => {
-  const [currentIndex, setCurrentIndex] = useState(0)
-  const [isMobile, setIsMobile] = useState(false)
-
-  // Detect mobile viewports to adjust slide offsets dynamically
-  useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 768)
-    checkMobile()
-    window.addEventListener('resize', checkMobile)
-    return () => window.removeEventListener('resize', checkMobile)
-  }, [])
-
-  const handleNext = () => {
-    setCurrentIndex((prev) => (prev + 1) % team.length)
-  }
-
-  const handlePrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + team.length) % team.length)
-  }
-
-  const handleCardClick = (index: number) => {
-    setCurrentIndex(index)
-  }
-
-  // Auto-play interval - resets automatically when user manually changes card
-  useEffect(() => {
-    const timer = setInterval(() => {
-      handleNext()
-    }, 5000)
-    return () => clearInterval(timer)
-  }, [currentIndex])
-
-  const offset = isMobile ? '52%' : '75%'
-
-  const cardVariants = {
-    active: {
-      x: '0%',
-      scale: 1,
-      opacity: 1,
-      zIndex: 10,
-    },
-    right: {
-      x: offset,
-      scale: 0.82,
-      opacity: 0.35,
-      zIndex: 5,
-    },
-    left: {
-      x: `-${offset}`,
-      scale: 0.82,
-      opacity: 0.35,
-      zIndex: 5,
-    },
-    hidden: {
-      x: '0%',
-      scale: 0.6,
-      opacity: 0,
-      zIndex: 1,
-    },
-  }
-
   return (
-    <section id="about" className="border-b border-border bg-muted/40 relative overflow-hidden py-24 md:py-32">
-      
-      {/* Premium Background Design */}
-      
-      {/* 1. Subtle Unsplash Code Overlay */}
-      <div className="absolute inset-0 opacity-[0.06] pointer-events-none" style={{ backgroundImage: `url(${ABOUT_IMG})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
-      
-      {/* 2. Hardware-Accelerated CSS Grid Lines */}
-      <div 
-        className="absolute inset-0 opacity-[0.85] dark:opacity-[0.6] pointer-events-none" 
-        style={{ 
+    <section id="about" className="relative overflow-hidden border-b border-border bg-muted/40 py-24 md:py-32">
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.55]"
+        style={{
           backgroundImage: `
             linear-gradient(to right, var(--color-border) 1px, transparent 1px),
             linear-gradient(to bottom, var(--color-border) 1px, transparent 1px)
-          `, 
-          backgroundSize: '48px 48px' 
-        }} 
+          `,
+          backgroundSize: '48px 48px',
+        }}
       />
-      
-      {/* 3. Glowing Ambient Orb centered behind the carousel */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[500px] h-[300px] sm:h-[500px] bg-primary/25 rounded-full blur-[80px] sm:blur-[120px] pointer-events-none z-0" />
-      
-      {/* Gradient Vignette to blend the borders */}
-      <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-transparent to-background/90 pointer-events-none" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-[110px]" />
 
-      <div className="relative z-10 mx-auto max-w-[1600px] px-4">
-        <div className="text-center mb-16 space-y-4">
-          <p className="eyebrow">People & Purpose</p>
+      <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-10">
+        <div className="mb-14 max-w-2xl">
+          <p className="eyebrow mb-4">The person behind the work</p>
           <h2 className="font-heading text-3xl font-bold uppercase tracking-[0.04em] text-foreground sm:text-4xl md:text-[2.75rem]">
-            Meet the team
+            Meet the founder
           </h2>
-          <p className="max-w-2xl mx-auto text-base leading-relaxed text-muted-foreground">
-            The people who understand the problem and build the solution.
+          <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
+            didehLabs is founder-led. I work directly with clients to understand the challenge, shape the solution and lead delivery from the first conversation through implementation.
           </p>
         </div>
 
-        {/* Carousel Container */}
-        <div className="relative flex flex-col items-center justify-center min-h-[650px] w-full max-w-5xl mx-auto px-2 md:px-4 overflow-visible">
-          
-          {/* Slider viewport - size scaled up significantly for desktop */}
-          <div className="relative w-full max-w-[290px] sm:max-w-[340px] md:max-w-[500px] h-[500px] md:h-[600px] flex items-center justify-center overflow-visible">
-            {team.map((member, idx) => {
-              let position = 'hidden'
-              if (idx === currentIndex) {
-                position = 'active'
-              } else if (idx === (currentIndex + 1) % team.length) {
-                position = 'right'
-              } else if (idx === (currentIndex - 1 + team.length) % team.length) {
-                position = 'left'
-              }
-
-              const isActive = position === 'active'
-
-              return (
-                <motion.div
-                  key={member.id}
-                  initial="hidden"
-                  animate={position}
-                  variants={cardVariants}
-                  transition={{ type: 'tween', ease: 'easeInOut', duration: 0.4 }}
-                  className={`absolute w-full h-full rounded-sm border border-white/[0.08] bg-navy-deep/95 p-6 md:p-10 text-white backdrop-blur-md shadow-2xl flex flex-col justify-between cursor-pointer`}
-                  onClick={() => !isActive && handleCardClick(idx)}
-                >
-                  <div className="space-y-5">
-                    <div className="flex justify-between items-center">
-                      <span className="text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary border border-primary/30 px-2.5 py-1 rounded-sm">
-                        {idx === 0 ? 'Founder' : idx === 1 ? 'Partner' : 'Partner'}
-                      </span>
-                      <span className="text-[10px] font-medium tracking-wide text-white/50">
-                        Remote-first
-                      </span>
-                    </div>
-
-                    <div className="flex items-center gap-4">
-                      {member.image ? (
-                        <img 
-                          src={member.image} 
-                          alt={`${member.name}, ${member.role}`}
-                          loading="lazy"
-                          decoding="async"
-                          className="h-14 w-14 rounded-full object-cover shrink-0 border border-primary/30"
-                        />
-                      ) : (
-                        <div className="h-14 w-14 rounded-full bg-primary text-navy-deep flex items-center justify-center font-heading text-xl font-bold shrink-0">
-                          {member.initials}
-                        </div>
-                      )}
-                      <div>
-                        <h3 className="font-heading text-lg font-bold uppercase tracking-wide truncate max-w-[170px] md:max-w-[280px]">
-                          {member.name}
-                        </h3>
-                        <p className="text-[10px] md:text-xs text-primary font-semibold tracking-wider uppercase mt-0.5 truncate max-w-[170px] md:max-w-[280px]">
-                          {member.role}
-                        </p>
-                      </div>
-                    </div>
-
-                    <p className="text-sm md:text-base text-white/75 leading-relaxed font-sans line-clamp-5 md:line-clamp-6">
-                      {member.bio}
-                    </p>
-
-                  </div>
-
-                  <div className="space-y-6">
-                    <div className="grid grid-cols-2 gap-4 border-t border-white/[0.08] pt-4">
-                      <div>
-                        <strong className="block text-xl md:text-2xl font-bold text-white font-heading">{member.years}</strong>
-                        <span className="text-[9px] md:text-[10px] uppercase tracking-wide text-white/50">Experience</span>
-                      </div>
-                      <div>
-                        <strong className="block text-xl md:text-2xl font-bold text-primary font-heading truncate">{member.specialty}</strong>
-                        <span className="text-[9px] md:text-[10px] uppercase tracking-wide text-white/50">Domain Focus</span>
-                      </div>
-                    </div>
-
-                    {isActive && (
-                      <div className="flex gap-2.5 pt-1">
-                        <a
-                          href={member.portfolio}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn-corporate flex-1 text-center py-2.5 text-xs font-bold uppercase tracking-wide flex items-center justify-center gap-1.5"
-                          onClick={(e) => e.stopPropagation()}
-                        >
-                          Portfolio
-                          <ArrowUpRight className="h-3.5 w-3.5" />
-                        </a>
-                        <a
-                          href={`mailto:${member.email}`}
-                          className="flex-1 text-center py-2.5 text-xs font-bold uppercase tracking-wide border border-white/20 hover:border-primary transition-colors flex items-center justify-center"
-                          onClick={(e) => e.stopPropagation()}
-                        >
-                          Email
-                        </a>
-                      </div>
-                    )}
-                  </div>
-                </motion.div>
-              )
-            })}
+        <motion.article
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="grid overflow-hidden border border-border bg-background shadow-xl md:grid-cols-[minmax(260px,0.85fr)_1.4fr]"
+        >
+          <div className="relative min-h-[340px] bg-navy-deep sm:min-h-[420px]">
+            <img
+              src={FOUNDER_IMAGE}
+              alt="Jedidiah Okon, founder of didehLabs"
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover object-center"
+            />
           </div>
 
-          {/* Navigation Controls */}
-          <div className="flex items-center gap-4 mt-8 relative z-10">
-            <button
-              onClick={handlePrev}
-              className="p-3 border border-border bg-background hover:border-primary hover:scale-110 transition-all duration-200 text-foreground cursor-pointer rounded-sm flex items-center justify-center shadow-sm"
-              aria-label="Previous Team Member"
-            >
-              <ArrowLeft className="h-5 w-5" />
-            </button>
-            <div className="text-xs font-bold tracking-wider text-muted-foreground uppercase min-w-[50px] text-center">
-              {currentIndex + 1} / {team.length}
+          <div className="flex flex-col justify-between gap-10 p-7 sm:p-10 lg:p-12">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Founder & Full-Stack Developer</p>
+              <h3 className="mt-3 font-heading text-2xl font-bold text-foreground sm:text-3xl">Jedidiah Okon</h3>
+              <p className="mt-5 text-base leading-relaxed text-muted-foreground">
+                I build digital products and practical business systems, bringing together frontend experiences, backend engineering and AI where they solve a real problem. Over the past three years, my work has spanned healthcare, fintech and education, with a consistent focus on turning complex needs into useful, dependable technology.
+              </p>
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                I keep didehLabs deliberately flexible. Each engagement starts with the actual scope; when a project needs specialist skills or additional delivery capacity, I bring in collaborators and assemble a project-specific team. That means the people involved are matched to the work, rather than presenting a permanent team roster that does not reflect how we currently operate.
+              </p>
             </div>
-            <button
-              onClick={handleNext}
-              className="p-3 border border-border bg-background hover:border-primary hover:scale-110 transition-all duration-200 text-foreground cursor-pointer rounded-sm flex items-center justify-center shadow-sm"
-              aria-label="Next Team Member"
-            >
-              <ArrowRight className="h-5 w-5" />
-            </button>
-          </div>
 
-        </div>
+            <div className="flex flex-wrap items-end justify-between gap-6 border-t border-border pt-6">
+              <div>
+                <strong className="block font-heading text-3xl font-bold text-foreground">3 years</strong>
+                <span className="mt-1 block text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">Building software</span>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="https://jedidiahokon.netlify.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-corporate inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-bold uppercase tracking-wide"
+                >
+                  View portfolio <ArrowUpRight className="h-4 w-4" />
+                </a>
+                <a
+                  href="mailto:hello@didehlabs.com.ng"
+                  className="inline-flex items-center justify-center border border-border px-5 py-3 text-xs font-bold uppercase tracking-wide text-foreground transition hover:border-primary"
+                >
+                  Get in touch
+                </a>
+              </div>
+            </div>
+          </div>
+        </motion.article>
       </div>
     </section>
   )
