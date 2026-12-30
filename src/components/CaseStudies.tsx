@@ -80,9 +80,8 @@ const CaseStudies = () => (
 
       <section className="mx-auto max-w-[1200px] px-4 py-16 sm:px-6 lg:px-10 lg:py-24" aria-label="Case studies">
         <div className="space-y-10">
-          {studies.map((study, index) => {
-            const Icon = study.icon
-            return (
+          {studies.map((study, index) => (
+
               <motion.article
                 key={study.name}
                 initial={{ opacity: 0, y: 18 }}
@@ -134,8 +133,7 @@ const CaseStudies = () => (
                   </div>
                 </div>
               </motion.article>
-            )
-          })}
+          ))}
         </div>
         <div className="mt-16 flex flex-col items-start justify-between gap-6 border-t border-border pt-10 sm:flex-row sm:items-center">
           <div>
