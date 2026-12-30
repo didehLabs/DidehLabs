@@ -1,9 +1,7 @@
 import { motion } from 'framer-motion';
 
 const items = [
-  "Website Performance Fixes", "Booking System Implementation", "Trust Signal Improvements",
-  "Local SEO Visibility", "Mobile Experience Overhauls", "Conversion Funnel Repair",
-  "AI Revenue Intelligence", "Automated Website Audits",
+  "Digital infrastructure", "Process digitisation", "Workflow automation", "Business systems", "AI and intelligent solutions", "Research and innovation",
 ];
 
 const Marquee = () => {

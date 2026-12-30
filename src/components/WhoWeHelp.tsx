@@ -2,10 +2,10 @@ import { motion } from 'framer-motion'
 import SectionHeading from './SectionHeading'
 
 const groups = [
-  { title: 'Health & Care', items: ['Private clinics', 'Dentists'] },
-  { title: 'Professional Services', items: ['Law firms', 'Accountants', 'Real estate agencies'] },
-  { title: 'Home & Trade Services', items: ['HVAC', 'Plumbers', 'Electricians', 'Roofing', 'Remodeling', 'Locksmiths'] },
-  { title: 'Everyday Local Business', items: ['Hair salons', 'Fitness studios', 'Bakeries', 'Coffee shops', 'Dog groomers'] },
+  { title: 'Manual work', items: ['Paper records', 'Repeated data entry', 'Slow reports'] },
+  { title: 'Disconnected tools', items: ['Systems that do not talk', 'Duplicate records'] },
+  { title: 'Scattered information', items: ['Files in many places', 'Hard-to-track approvals'] },
+  { title: 'Poor visibility', items: ['No clear dashboard', 'Unreliable reporting'] },
 ]
 
 const markets = ['United Arab Emirates', 'United Kingdom', 'Canada', 'Australia', 'United States', 'Nigeria']
@@ -15,9 +15,9 @@ const WhoWeHelp = () => {
     <section id="who" className="section-y border-b border-border bg-muted/40">
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          subtitle="Who we help"
-          title="Owner-run businesses that live on local customers"
-          description="When a customer can't book, can't trust the site or can't load the page, they call someone else. We find those leaks and fix them."
+          subtitle="The problem"
+          title="What is stopping your organisation from working better?"
+          description="Most organisations do not start with a technical brief. They start with friction like this."
           centered
         />
         <motion.div

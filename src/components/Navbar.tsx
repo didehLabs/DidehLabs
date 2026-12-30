@@ -6,7 +6,6 @@ import ThemeToggle from './ThemeToggle'
 const NAV = [
   { label: 'Process', href: '#how' },
   { label: 'Services', href: '#services' },
-  { label: 'Diagnostic Engine', href: '#demo' },
   { label: 'About', href: '#about' },
   { label: 'Tech Stack', href: '#materials' },
   { label: 'Our Story', href: '#history' },

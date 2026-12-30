@@ -1,23 +1,23 @@
 # didehLabs
 
-> didehLabs is an AI growth intelligence studio for local businesses. Our engine finds the hidden website problems that cost owner-run businesses customers and revenue, then our engineers fix them.
+> didehLabs is a technology and transformation partner. We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
 
 ## What we do
 
-The engine scans local businesses on Google Maps and business directories, audits their real websites, turns the findings into business language (lost bookings, lost trust, lost revenue), and ranks each opportunity. We reach owners by email or WhatsApp with what we found, follow up, and then fix the problems.
+We understand, diagnose, design, implement, enable and improve.
 
 ## Services
 
-- Website Performance Fixes: We find the bottlenecks that make pages slow and fix them so visitors stay.
-- Booking System Implementation: Online booking and ordering so enquiries turn into appointments and sales.
-- Trust Signal Improvements: Reviews, proof, clear services and secure browsing that earn customer confidence.
-- Local SEO Visibility: Metadata, schema markup and local search readiness so nearby customers find you.
-- Mobile Experience Overhauls: Rebuilding broken or clumsy mobile experiences so they work on every screen.
-- Conversion Funnel Repair: Clear calls to action, WhatsApp and booking paths, and lead capture that works.
+- Digital infrastructure: Websites, web applications, content management, portals and integrations, with maintenance to keep them working.
+- Process digitisation: Move paper-based and scattered processes into structured digital forms, records and document workflows.
+- Workflow automation: Cut repetitive work with approvals, notifications, scheduled tasks, reporting and system integrations.
+- Business systems: Tools to manage customers, applications, cases, inventory and projects, with clear dashboards.
+- AI and intelligent solutions: Document understanding, knowledge search and assisted communication, where AI brings a real operational benefit.
+- Research and innovation: Feasibility studies and prototypes that test new approaches to complex problems.
 
 ## Industries
 
-Private clinics, Dentists, Law firms, Accountants, Real estate agencies, HVAC, Plumbers, Electricians, Roofing, Remodeling, Locksmiths, Hair salons, Fitness studios, Bakeries, Coffee shops, Dog groomers
+Businesses, Institutions
 
 ## Markets
 
@@ -30,25 +30,22 @@ Jedidiah Okon, Founder & Full-Stack Engineer (https://jedidiahokon.netlify.app)
 ## FAQ
 
 ### What does didehLabs do?
-didehLabs is an AI growth intelligence studio for local businesses. Our engine finds the hidden problems on a business's website that cost it customers and revenue, such as slow pages, a broken mobile experience, missing booking paths and weak trust signals. Then our engineers fix them.
+didehLabs is a technology and transformation partner. We work to understand how your organisation operates, then build or integrate the systems that help it work better.
 
-### How does the website audit work?
-The engine audits the real website for speed, mobile experience, security, broken images and assets, booking and contact paths, and trust signals. It then explains what each problem is likely costing the business in lost bookings, lost trust and lost revenue.
+### Do you only build websites?
+No. Websites are part of our digital infrastructure work. We also digitise processes, automate workflows and build business systems.
 
-### What problems do you fix?
-We fix website performance, implement booking systems, improve trust signals, improve local SEO visibility, overhaul mobile experiences and repair conversion funnels.
+### How does an engagement start?
+With the problem. We learn how work happens today, identify the bottlenecks, and propose the smallest useful solution.
 
-### Which businesses do you work with?
-Owner-run businesses that depend on local customers, including private clinics, dentists, law firms, accountants, real estate agencies, HVAC, plumbing, electrical, roofing and remodeling companies, locksmiths, hair salons, fitness studios, bakeries, coffee shops and dog groomers.
+### Do we have to replace our current tools?
+Not necessarily. Where it makes sense, we improve or connect what you already use.
 
-### Which countries do you serve?
-Our engine currently scans businesses in the United Arab Emirates, United Kingdom, Canada, Australia, United States and Nigeria. We are based in Lagos, Nigeria, and work remotely.
+### What happens after launch?
+We train users, document the workflows and can stay on to maintain and improve the system.
 
-### Why might didehLabs contact my business?
-If we get in touch, it is by email or WhatsApp, and it is because our audit found something specific on your website. We show you what we found and what it may be costing you.
-
-### How do I find out what my website is costing me?
-Send us your website by email or on WhatsApp from the contact section. We respond within 24 hours.
+### Where are you based?
+Lagos, Nigeria. We work remotely.
 
 ## Contact
 

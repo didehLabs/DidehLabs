@@ -10,7 +10,6 @@ export { default as BrandStory } from "./BrandStory";
 export { default as Legacy } from "./Legacy";
 export { default as WhoWeHelp } from "./WhoWeHelp";
 export { default as Materials } from "./Materials";
-export { default as DiagnosticEngine } from "./DiagnosticEngine";
 export { default as FAQ } from "./FAQ";
 export { default as CTA } from "./CTA";
 export { default as Footer } from "./Footer";

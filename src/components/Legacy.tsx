@@ -10,13 +10,13 @@ const Legacy = () => {
           <div className="lg:col-span-5">
             <p className="eyebrow mb-4">Legacy & Reach</p>
             <h2 className="font-heading text-3xl font-bold uppercase tracking-[0.04em] text-foreground md:text-4xl">
-              From web engineering to growth intelligence
+              From building products to improving how organisations work
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              didehLabs began as a full-stack web engineering practice. Working on business websites showed us how many customers are lost to problems owners never see. So we built an AI engine to find them.
+              didehLabs began as a full-stack web engineering practice. Practical work showed us that the bigger problem is often the process behind the website.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              Today the engine scans local businesses in six countries, and our engineers fix what it finds.
+              Today we combine engineering, research and process thinking to address that.
             </p>
           </div>
           <div className="lg:col-span-7">

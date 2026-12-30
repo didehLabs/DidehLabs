@@ -4,7 +4,6 @@ import {
   Marquee,
   Process,
   Services,
-  DiagnosticEngine,
   ValuesStrip,
   About,
   PeopleBand,
@@ -21,7 +20,7 @@ import {
 const App = () => {
   return (
     <div className="relative z-[2] flex min-h-screen w-full flex-col overflow-x-hidden">
-      <SEO title="didehLabs | AI Growth Intelligence for Local Businesses" />
+      <SEO title="didehLabs | Technology. Systems. Transformation." />
       
       {/* Noise Overlay */}
       <div className="noise-overlay" aria-hidden />
@@ -30,15 +29,14 @@ const App = () => {
       <main id="main">
       <Hero />
       <Marquee />
+      <WhoWeHelp />
       <Process />
       <Services />
-      <DiagnosticEngine />
       <ValuesStrip />
       <About />
       <PeopleBand />
       <BrandStory />
       <Legacy />
-      <WhoWeHelp />
       <Materials />
       <FAQ />
       <CTA />

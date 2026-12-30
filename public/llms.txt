@@ -1,21 +1,21 @@
 # didehLabs
 
-> didehLabs is an AI growth intelligence studio for local businesses. Our engine finds the hidden website problems that cost owner-run businesses customers and revenue, then our engineers fix them.
+> didehLabs is a technology and transformation partner. We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
 
 ## Pages
 
-- [Home](https://www.didehlabs.com.ng/): didehLabs uses AI to find the website problems costing local businesses customers, then fixes them: speed, booking, trust, SEO and mobile.
+- [Home](https://www.didehlabs.com.ng/): We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
 - [Sitemap](https://www.didehlabs.com.ng/sitemap.xml): Machine-readable list of pages
 - [Full details for AI systems](https://www.didehlabs.com.ng/llms-full.txt): Services, markets, industries and FAQ
 
 ## Services
 
-- Website Performance Fixes: We find the bottlenecks that make pages slow and fix them so visitors stay.
-- Booking System Implementation: Online booking and ordering so enquiries turn into appointments and sales.
-- Trust Signal Improvements: Reviews, proof, clear services and secure browsing that earn customer confidence.
-- Local SEO Visibility: Metadata, schema markup and local search readiness so nearby customers find you.
-- Mobile Experience Overhauls: Rebuilding broken or clumsy mobile experiences so they work on every screen.
-- Conversion Funnel Repair: Clear calls to action, WhatsApp and booking paths, and lead capture that works.
+- Digital infrastructure: Websites, web applications, content management, portals and integrations, with maintenance to keep them working.
+- Process digitisation: Move paper-based and scattered processes into structured digital forms, records and document workflows.
+- Workflow automation: Cut repetitive work with approvals, notifications, scheduled tasks, reporting and system integrations.
+- Business systems: Tools to manage customers, applications, cases, inventory and projects, with clear dashboards.
+- AI and intelligent solutions: Document understanding, knowledge search and assisted communication, where AI brings a real operational benefit.
+- Research and innovation: Feasibility studies and prototypes that test new approaches to complex problems.
 
 ## Markets
 

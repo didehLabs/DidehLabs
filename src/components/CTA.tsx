@@ -13,20 +13,20 @@ const CTA = () => {
           <div>
             <p className="eyebrow mb-4">Contact</p>
             <h2 className="font-heading text-3xl font-bold uppercase tracking-[0.04em] text-foreground md:text-4xl">
-              Ask what your website is costing you
+              Tell us what is slowing you down
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              Share your website and what your business does. We&apos;ll review it and show you where customers are being lost, and what it would take to fix it.
+              Describe the process or problem. We will help you work out where to start.
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
                 href="mailto:okonjedidiah5@gmail.com"
                 className="btn-corporate px-8 text-center transition-transform duration-200 hover:scale-105"
               >
-                Request a website review
+                Discuss a challenge
               </a>
               <a
-                href="https://wa.me/2347042932301?text=Hello%20Jedidiah,%20I'd%20like%20to%20get%20a%20review%20of%20my%20website%20from%20didehLabs."
+                href="https://wa.me/2347042932301?text=Hello%20Jedidiah,%20I'd%20like%20to%20discuss%20an%20operational%20challenge%20with%20didehLabs."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center border border-border bg-transparent px-8 py-3 text-sm font-semibold uppercase tracking-wide text-foreground transition-all duration-200 hover:border-primary hover:scale-105 text-center"

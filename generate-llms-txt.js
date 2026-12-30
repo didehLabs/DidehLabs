@@ -5,7 +5,7 @@ const site = JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/data/site.
 const publicDir = path.join(process.cwd(), "public");
 fs.mkdirSync(publicDir, { recursive: true });
 
-const summary = `${site.name} is an AI growth intelligence studio for local businesses. Our engine finds the hidden website problems that cost owner-run businesses customers and revenue, then our engineers fix them.`;
+const summary = `${site.name} is a technology and transformation partner. We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.`;
 const services = site.services.map((s) => `- ${s.name}: ${s.description}`).join("\n");
 const contact = `- Website: ${site.url}/\n- Email: ${site.email}\n- WhatsApp: ${site.whatsapp}\n- Location: Lagos, Nigeria (remote-first)`;
 
@@ -40,7 +40,7 @@ const full = `# ${site.name}
 
 ## What we do
 
-The engine scans local businesses on Google Maps and business directories, audits their real websites, turns the findings into business language (lost bookings, lost trust, lost revenue), and ranks each opportunity. We reach owners by email or WhatsApp with what we found, follow up, and then fix the problems.
+We understand, diagnose, design, implement, enable and improve.
 
 ## Services
 

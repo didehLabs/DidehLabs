@@ -3,26 +3,12 @@ import { useInView } from 'react-intersection-observer'
 import SectionHeading from './SectionHeading'
 
 const steps = [
-  {
-    num: "01",
-    title: "Scout & Discover",
-    desc: "Automated scouts search Google Maps and business directories for local businesses, capturing their website, contact details and social presence.",
-  },
-  {
-    num: "02",
-    title: "Decide & Audit",
-    desc: "AI decides which businesses are worth pursuing. The engine then audits the real site: speed, mobile, security, broken assets, booking and contact paths, and trust signals.",
-  },
-  {
-    num: "03",
-    title: "Quantify the Opportunity",
-    desc: "Findings are turned into business language: lost bookings, lost trust, lost revenue. Each business gets a ranked opportunity based on conversion-impacting gaps.",
-  },
-  {
-    num: "04",
-    title: "Reach Out & Fix",
-    desc: "We contact the owner by email or WhatsApp with what we found, follow up, and fix the leaks: performance, booking, trust, SEO, mobile and conversion paths.",
-  },
+  { num: "01", title: "Understand", desc: "We learn your people, processes, tools, information flows and constraints." },
+  { num: "02", title: "Diagnose", desc: "We identify bottlenecks, duplication, risk and avoidable manual effort." },
+  { num: "03", title: "Design", desc: "We map a better process and define the smallest suitable solution." },
+  { num: "04", title: "Implement", desc: "We build, configure or integrate in manageable phases." },
+  { num: "05", title: "Enable", desc: "We train users, document workflows and support the transition." },
+  { num: "06", title: "Improve", desc: "We review usage, resolve issues and refine as needs change." },
 ]
 
 const Process = () => {
@@ -33,8 +19,8 @@ const Process = () => {
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
           subtitle="Our Process"
-          title="How the engine works"
-          description="Every engagement starts with evidence. If we get in touch, it's because we have already found something specific, and we can show you what it costs."
+          title="How we work"
+          description="Every engagement starts with the problem, not a software specification."
           centered
         />
 
@@ -45,7 +31,7 @@ const Process = () => {
             hidden: {},
             visible: { transition: { staggerChildren: 0.08 } },
           }}
-          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
         >
           {steps.map((step) => (
             <motion.div

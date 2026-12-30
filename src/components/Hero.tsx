@@ -28,7 +28,7 @@ const Hero = () => {
             transition={{ duration: 0.5 }}
             className="eyebrow mb-4 text-primary"
           >
-            AI-Native · Evidence-First · Revenue-Focused
+            Technology. Systems. Transformation.
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
@@ -36,7 +36,7 @@ const Hero = () => {
             transition={{ duration: 0.55, delay: 0.05 }}
             className="font-heading text-4xl font-bold uppercase leading-[1.05] tracking-[0.04em] text-white sm:text-5xl md:text-6xl lg:text-[3.5rem] xl:text-[4rem]"
           >
-            We find the revenue your website is losing, then fix it
+            We transform how businesses work through technology
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 16 }}
@@ -44,7 +44,7 @@ const Hero = () => {
             transition={{ duration: 0.55, delay: 0.12 }}
             className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl"
           >
-            didehLabs is an AI growth intelligence studio for local businesses. Our engine scans businesses, audits their real websites, and shows exactly where customers are slipping away. Then our engineers fix it.
+            We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -57,14 +57,14 @@ const Hero = () => {
               className="btn-corporate px-8 py-3.5"
               onClick={() => document.querySelector('#services')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              See what we fix
+              See what we do
             </button>
             <button
               type="button"
               className="inline-flex items-center justify-center border border-white/90 bg-transparent px-8 py-3.5 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-white/10 cursor-pointer"
-              onClick={() => document.querySelector('#demo')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => document.querySelector('#how')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              See the audit engine
+              How we work
             </button>
           </motion.div>
         </div>

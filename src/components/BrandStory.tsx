@@ -14,10 +14,10 @@ const BrandStory = () => {
             We are DidehLabs
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-            We believe every local business is losing customers to digital problems it cannot see. So we built an AI engine that finds those leaks, measures what they cost, and proves it with evidence.
+            We believe technology should make organisations more capable. So we begin by asking what is stopping yours from operating better and growing.
           </p>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-            Then our engineers fix them: faster pages, easier booking, stronger trust and better local visibility. Real business results, explained in plain language.
+            Then we design, build and support a practical answer, phased to what you can adopt.
           </p>
           <button
             type="button"

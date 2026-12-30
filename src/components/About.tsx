@@ -11,7 +11,7 @@ const team = [
     initials: 'JO',
     name: 'Jedidiah Okon',
     role: 'Founder & Full-Stack Engineer',
-    bio: "I'm Jedidiah Okon, founder of didehLabs. I built the engine that finds and audits local businesses' websites, and I lead the engineering behind every fix. Before didehLabs I shipped healthcare, fintech and EdTech platforms.",
+    bio: "I'm Jedidiah Okon, founder of didehLabs. I lead the engineering behind the systems we design and build. Before didehLabs I shipped healthcare, fintech and EdTech platforms.",
     years: '4+',
     specialty: 'AI & Full-Stack',
     stack: [
@@ -159,7 +159,7 @@ const About = () => {
             Meet the team
           </h2>
           <p className="max-w-2xl mx-auto text-base leading-relaxed text-muted-foreground">
-            The people who build the engine and fix what it finds.
+            The people who understand the problem and build the solution.
           </p>
         </div>
 

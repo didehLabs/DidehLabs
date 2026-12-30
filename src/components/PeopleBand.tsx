@@ -26,7 +26,7 @@ const PeopleBand = () => {
           viewport={{ once: true }}
           className="font-heading text-3xl font-bold uppercase tracking-[0.04em] sm:text-4xl md:text-5xl"
         >
-          Find out what your website is costing you
+          Bring us an operational challenge
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 14 }}
@@ -49,7 +49,7 @@ const PeopleBand = () => {
             className="btn-corporate min-w-[200px]"
             onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
           >
-            Get a website review
+            Start a conversation
           </button>
           <button
             type="button"

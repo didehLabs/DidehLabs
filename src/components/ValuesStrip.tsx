@@ -2,11 +2,11 @@ import { Gauge, Crosshair, ShieldCheck, Cpu, Handshake } from 'lucide-react'
 import { motion } from 'framer-motion'
 
 const values = [
-  { icon: Crosshair, label: 'Evidence-first', text: 'Every recommendation comes from a real audit of your real website, not a guess.' },
-  { icon: Handshake, label: 'Plain language', text: 'We talk about lost bookings and lost revenue, not technical scores.' },
-  { icon: Gauge, label: 'Performance', text: 'Fast pages keep visitors long enough to become customers.' },
-  { icon: ShieldCheck, label: 'Trust', text: 'Secure sites, visible proof and clear services that earn customer confidence.' },
-  { icon: Cpu, label: 'AI-native', text: 'AI finds and explains the gaps. Our engineers fix them.' },
+  { icon: Crosshair, label: 'Problem first', text: 'We understand the need before we prescribe software.' },
+  { icon: Handshake, label: 'Honest measures', text: 'We agree on success measures and report actual results.' },
+  { icon: Gauge, label: 'Adoption', text: 'Training and workflow fit are part of delivery.' },
+  { icon: ShieldCheck, label: 'Trust', text: 'We handle your data responsibly, with human oversight.' },
+  { icon: Cpu, label: 'Practical AI', text: 'We use AI only where it improves the process.' },
 ]
 
 const ValuesStrip = () => {
@@ -19,7 +19,7 @@ const ValuesStrip = () => {
             Non‑negotiables
           </h2>
           <p className="mt-3 text-muted-foreground">
-            The principles behind our engine and every fix we ship.
+            The principles behind how we work.
           </p>
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">

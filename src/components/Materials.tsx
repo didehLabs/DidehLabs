@@ -4,7 +4,7 @@ import SectionHeading from './SectionHeading'
 const categories = [
   {
     name: 'Frontend Systems',
-    detail: 'Next.js, React, TypeScript and Tailwind CSS for fast, responsive, mobile-first websites.',
+    detail: 'Next.js, React, TypeScript and Tailwind CSS for fast, responsive, mobile-first web applications.',
     src: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80',
   },
   {
@@ -18,7 +18,7 @@ const categories = [
     src: 'https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=900&q=80',
   },
   {
-    name: 'The Audit Engine',
+    name: 'Automation and AI',
     detail: 'Gemini AI for analysis, Lighthouse and Playwright for real browser testing, and automated email and WhatsApp delivery.',
     src: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=900&q=80',
   },
@@ -30,8 +30,8 @@ const Materials = () => {
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
           subtitle="Our Tech Stack"
-          title="The stack behind the engine"
-          description="The same modern stack powers our audit engine and the websites we fix."
+          title="The stack behind our systems"
+          description="A modern, maintainable stack for the systems we build."
           centered
         />
 

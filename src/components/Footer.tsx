@@ -9,23 +9,22 @@ const Footer = () => {
       links: [
         { label: 'About Team', href: '#about' },
         { label: 'Services', href: '#services' },
-        { label: 'Diagnostic Engine', href: '#demo' },
         { label: 'Process Workflow', href: '#how' },
       ],
     },
     {
-      title: 'What we fix',
+      title: 'What we do',
       links: [
-        { label: 'Website Performance', href: '#services' },
-        { label: 'Booking Systems', href: '#services' },
-        { label: 'Trust & Local SEO', href: '#services' },
-        { label: 'Mobile & Conversion', href: '#services' },
+        { label: 'Digital Infrastructure', href: '#services' },
+        { label: 'Process Digitisation', href: '#services' },
+        { label: 'Workflow Automation', href: '#services' },
+        { label: 'Business Systems & AI', href: '#services' },
       ],
     },
     {
       title: 'Resources',
       links: [
-        { label: 'Who we help', href: '#who' },
+        { label: 'Problems we solve', href: '#who' },
         { label: 'FAQ', href: '#faq' },
         { label: 'Contact', href: '#contact' },
         { label: 'Privacy Policy', href: '#' },
@@ -54,7 +53,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="max-w-md text-sm leading-relaxed text-white/75">
-              AI growth intelligence for local businesses. We find the digital leaks that cost you customers and revenue, then fix them.
+              We help organisations modernise operations, digitise processes and build systems that support growth.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               {[

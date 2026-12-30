@@ -61,12 +61,12 @@ function seoPlugin(): Plugin {
       },
       areaServed: countries,
       knowsAbout: [
-        'Website audits',
+        'Workflow automation',
         'Website performance',
         'Local SEO',
         'Booking systems',
         'Conversion optimization',
-        'AI growth intelligence',
+        'business process digitisation',
       ],
       founder: { '@id': `${u}/#founder` },
       contactPoint: [

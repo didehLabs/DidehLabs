@@ -1,48 +1,19 @@
-import { Zap, Target, CalendarCheck, ShieldCheck, Search, Smartphone } from 'lucide-react'
+import { Globe, FileText, Workflow, LayoutDashboard, Cpu, FlaskConical } from 'lucide-react'
+import site from '../data/site.json'
 import { motion } from 'framer-motion'
 import SectionHeading from './SectionHeading'
 
-const pillars = [
-  {
-    icon: Zap,
-    title: 'Website Performance Fixes',
-    body: 'Slow pages send customers away before they see anything. We find the bottlenecks, then fix them so pages load fast and visitors stay.',
-  },
-  {
-    icon: CalendarCheck,
-    title: 'Booking System Implementation',
-    body: 'Make it easy for customers to book or order online, so enquiries turn into appointments and sales instead of lost opportunities.',
-  },
-  {
-    icon: ShieldCheck,
-    title: 'Trust Signal Improvements',
-    body: 'Reviews, proof, clear services and secure browsing. We fix what makes visitors hesitate, so they trust you before they call.',
-  },
-  {
-    icon: Search,
-    title: 'Local SEO Visibility',
-    body: 'Be found by customers nearby: metadata, schema markup and local search readiness, so your business shows up when it matters.',
-  },
-  {
-    icon: Smartphone,
-    title: 'Mobile Experience Overhauls',
-    body: 'Most customers arrive on a phone. We rebuild broken or clumsy mobile experiences so they work properly on every screen.',
-  },
-  {
-    icon: Target,
-    title: 'Conversion Funnel Repair',
-    body: 'Clear calls to action, WhatsApp and booking paths, and lead capture that works, so more visitors become customers.',
-  },
-]
+const icons = [Globe, FileText, Workflow, LayoutDashboard, Cpu, FlaskConical]
+const pillars = site.services.map((s, i) => ({ icon: icons[i], title: s.name, body: s.description }))
 
 const Services = () => {
   return (
     <section id="services" className="section-y border-b border-border bg-background">
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          subtitle="Our services"
-          title="We fix the leaks the engine finds"
-          description="didehLabs helps owner-run businesses find and fix the digital problems that cost them customers and revenue. Here is what we fix."
+          subtitle="Capabilities"
+          title="What we help you build and improve"
+          description="We start with the operational problem, then choose the right technology for it."
           centered
         />
 
