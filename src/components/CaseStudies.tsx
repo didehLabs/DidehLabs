@@ -1,10 +1,11 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, CheckCircle2, Compass, FileSearch, Layers3 } from 'lucide-react'
+import { ArrowRight, CheckCircle2, Compass, Lightbulb } from 'lucide-react'
 import SEO from './SEO'
 
 const studies = [
   {
     name: 'LAN',
+    logo: 'https://res.cloudinary.com/yddlhx8a/image/upload/v1798671730/lanlogo.png',
     category: 'Digital infrastructure · Content operations',
     title: 'Improving a digital presence and the work behind keeping it current',
     summary: 'A practical engagement spanning website experience, content management and the routines that keep organisational information useful.',
@@ -16,12 +17,19 @@ const studies = [
       'Walkthroughs to help the team manage routine content updates independently.',
     ],
     explored: 'Operational tools were also explored as a possible next step. Exploration is not presented as a deployed system.',
+    challenge: 'The work was not only about changing pages. The website also needed a maintainable way for the team to keep articles, events and other information current after the initial improvements.',
+    lessons: [
+      'A website handover is incomplete if routine content updates still depend entirely on the original developer.',
+      'Content management tools create value when the people responsible for publishing understand how to use them.',
+      'Operational tooling should follow a clear understanding of recurring needs; it should not be presented as delivered simply because it was discussed.',
+    ],
     outcome: 'The work established a more manageable content-publishing workflow and supported the team in handling routine updates. No traffic, conversion or revenue uplift is claimed because no verified measurement has been supplied.',
     status: 'Implemented work',
-    icon: Layers3,
+
   },
   {
     name: 'BC Kash',
+    logo: 'https://res.cloudinary.com/yddlhx8a/image/upload/v1798671735/bc_kash_logo.png',
     category: 'Process digitisation · Reporting operations',
     title: 'Making a complex reporting workflow easier to understand and improve',
     summary: 'An examination of a recurring microfinance reporting process involving operational records, quarter-based spreadsheets and repeated manual collation.',
@@ -31,10 +39,17 @@ const studies = [
       'Clarified how records, reporting periods, spreadsheet calculations and final entries related to one another.',
       'Identified repetitive classification, aggregation and transfer steps as candidates for process improvement.',
     ],
+    challenge: 'The reporting process had several connected rules: weekly records had to be assigned to the right reporting period, figures aggregated across spreadsheet columns, and totals transferred into the correct quarter-based report. Automating one step without first preserving and validating those rules could produce incorrect reports. The proposed Apps Script-to-backend integration was not completed, so the manual workflow remained in place.',
     explored: 'A more structured digital workflow was considered, including digital intake, document handling, validation and automated calculations. A proposed Apps Script-to-backend integration was not completed and is not described as a live automation.',
+    lessons: [
+      'Understand the reporting rules and exceptions before automating. Reproducing spreadsheet steps without validating the underlying logic can simply move errors into software.',
+      'Data quality, reporting-period rules and source-document completeness are prerequisites for dependable automated reporting.',
+      'A proposed integration is not an operational solution. It must be built, tested against real reporting cycles, accepted by users and monitored before it can be called implemented.',
+      'When implementation is not completed, say so plainly and retain the existing process rather than imply that automation has already delivered benefits.',
+    ],
     outcome: 'The process and its digitisation opportunities were made clearer. No production deployment, time savings, error reduction or adoption outcome is claimed.',
     status: 'Workflow analysis',
-    icon: FileSearch,
+
   },
 ]
 
@@ -79,10 +94,10 @@ const CaseStudies = () => (
                 <div className="grid lg:grid-cols-[0.85fr_1.5fr]">
                   <div className="border-b border-border bg-muted/50 p-7 sm:p-9 lg:border-b-0 lg:border-r lg:p-10">
                     <div className="flex items-center justify-between gap-4">
-                      <span className="text-sm font-bold uppercase tracking-[0.18em] text-primary">{study.name}</span>
+                      <span className="sr-only">{study.name}</span>
                       <span className="border border-border bg-background px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-muted-foreground">{study.status}</span>
                     </div>
-                    <Icon className="mt-12 h-9 w-9 text-primary" strokeWidth={1.4} aria-hidden />
+                    <img src={study.logo} alt={`${study.name} logo`} loading="lazy" decoding="async" className="mt-10 h-14 max-w-[190px] object-contain object-left" />
                     <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">{study.category}</p>
                     <h2 className="mt-4 font-heading text-2xl font-bold uppercase leading-tight tracking-[0.02em] text-foreground sm:text-3xl">{study.title}</h2>
                     <p className="mt-5 leading-relaxed text-muted-foreground">{study.summary}</p>
@@ -93,6 +108,10 @@ const CaseStudies = () => (
                       <p className="mt-3 leading-relaxed text-muted-foreground">{study.context}</p>
                     </div>
                     <div>
+                      <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-foreground">The challenge</h3>
+                      <p className="mt-3 leading-relaxed text-muted-foreground">{study.challenge}</p>
+                    </div>
+                    <div>
                       <h3 className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-foreground"><CheckCircle2 className="h-4 w-4 text-primary" /> Work completed</h3>
                       <ul className="mt-3 space-y-2.5">
                         {study.delivered.map(item => <li key={item} className="flex gap-3 text-sm leading-relaxed text-muted-foreground"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />{item}</li>)}
@@ -101,6 +120,12 @@ const CaseStudies = () => (
                     <div className="border-l-2 border-primary pl-4">
                       <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-foreground">Exploration and boundaries</h3>
                       <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{study.explored}</p>
+                    </div>
+                    <div className="border-t border-border pt-6">
+                      <h3 className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-foreground"><Lightbulb className="h-4 w-4 text-primary" /> Lessons learned</h3>
+                      <ul className="mt-3 space-y-2.5">
+                        {study.lessons.map(item => <li key={item} className="flex gap-3 text-sm leading-relaxed text-muted-foreground"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />{item}</li>)}
+                      </ul>
                     </div>
                     <div className="border-t border-border pt-6">
                       <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-foreground">What we can say about the outcome</h3>
