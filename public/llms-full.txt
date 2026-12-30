@@ -32,26 +32,25 @@ We distinguish delivered work from pilots, proposals and experiments. We do not 
 
 **Focus:** Digital infrastructure and content operations.
 
-**Context:** The organisation needed its website and content operations to be easier to navigate, maintain and update.
+**Context and challenge:** The organisation needed its website and content operations to be easier to navigate, maintain and update, including after the initial website work.
 
 **Implemented work:** Website structure, navigation and user-experience improvements; Sanity CMS content management and article publishing support; forms and event updates; information organisation; and walkthroughs supporting independent routine content management.
 
-**Exploration:** Operational tooling was explored as a possible next step. It is not represented as a deployed system.
+**Lessons learned:** A website handover is incomplete if routine updates still depend entirely on the original developer. Content tools create value when the people responsible for publishing can use them. Operational tooling should follow a clear understanding of recurring needs and must not be presented as delivered merely because it was discussed.
 
-**Evidence and outcomes:** The work established a more manageable content-publishing workflow and supported the team in handling routine updates. No traffic, conversion or revenue uplift is claimed because no verified measurement has been supplied.
+**Exploration and outcomes:** Operational tooling was explored as a possible next step, not deployed. The work established a more manageable content-publishing workflow. No traffic, conversion or revenue uplift is claimed without verified measurement.
 
 ### BC Kash — Reporting workflow analysis
 
 **Focus:** Process digitisation and reporting operations.
 
-**Context:** A recurring microfinance reporting process involved weekly records, quarter-based spreadsheets, aggregation and transfer of totals into reporting sheets.
+**Context and challenge:** Weekly records had to be assigned to the correct reporting period, figures aggregated across spreadsheet columns, and totals transferred into the appropriate quarter-based report. Automating individual steps without preserving and validating those rules could produce incorrect reports.
 
-**Work examined:** The existing weekly reporting sequence and its dependencies; the relationship between records, reporting periods, spreadsheet calculations and final entries; and repetitive classification, aggregation and transfer steps that could be candidates for process improvement.
+**Work examined:** The existing weekly reporting sequence and dependencies; the relationship between records, reporting periods, spreadsheet calculations and final entries; and repetitive classification, aggregation and transfer steps that could be candidates for process improvement.
 
-**Exploration:** A more structured digital workflow was considered, including digital intake, document handling, validation and automated calculations. A proposed Apps Script-to-backend integration was not completed as a production integration and is not described as live automation.
+**Lessons learned:** Understand reporting rules and exceptions before automating. Data quality, reporting-period rules and source-document completeness are prerequisites for dependable automated reporting. A proposed integration is not an operational solution: it must be built, tested against real reporting cycles, accepted by users and monitored. When implementation is not completed, state that plainly and do not imply benefits that have not been realised.
 
-**Evidence and outcomes:** The process and its digitisation opportunities were made clearer. No production deployment, time savings, error reduction or adoption outcome is claimed.
-
+**Exploration and outcomes:** Digital intake, document handling, validation and automated calculations were considered. A proposed Apps Script-to-backend integration was not completed, so the manual workflow remained in place. No production deployment, time savings, error reduction or adoption outcome is claimed.
 ## Industries
 
 Businesses and institutions.
