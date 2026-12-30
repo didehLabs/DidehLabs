@@ -5,14 +5,10 @@ const site = JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/data/site.
 const baseUrl = site.url;
 const today = new Date().toISOString().split("T")[0];
 
-// Public canonical routes. Keep this list aligned with the built site and llms.txt.
 const pages = [
-  {
-    url: "/case-studies/",
-    changefreq: "monthly",
-    priority: "0.8",
-    images: [],
-  },
+  { url: "/case-studies/", changefreq: "monthly", priority: "0.8", images: [] },
+  { url: "/privacy-policy/", changefreq: "yearly", priority: "0.4", images: [] },
+  { url: "/terms/", changefreq: "yearly", priority: "0.4", images: [] },
   {
     url: "/",
     changefreq: "weekly",
@@ -28,12 +24,12 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 
 let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
 xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
-for (const p of pages) {
-  xml += `  <url>\n    <loc>${baseUrl}${p.url}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n`;
-  xml += `    <xhtml:link rel="alternate" hreflang="en" href="${baseUrl}${p.url}" />\n`;
-  xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${baseUrl}${p.url}" />\n`;
-  for (const i of p.images) {
-    xml += `    <image:image>\n      <image:loc>${baseUrl}${i.loc}</image:loc>\n      <image:title>${esc(i.title)}</image:title>\n      <image:caption>${esc(i.caption)}</image:caption>\n    </image:image>\n`;
+for (const page of pages) {
+  xml += `  <url>\n    <loc>${baseUrl}${page.url}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${page.changefreq}</changefreq>\n    <priority>${page.priority}</priority>\n`;
+  xml += `    <xhtml:link rel="alternate" hreflang="en" href="${baseUrl}${page.url}" />\n`;
+  xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${baseUrl}${page.url}" />\n`;
+  for (const image of page.images) {
+    xml += `    <image:image>\n      <image:loc>${baseUrl}${image.loc}</image:loc>\n      <image:title>${esc(image.title)}</image:title>\n      <image:caption>${esc(image.caption)}</image:caption>\n    </image:image>\n`;
   }
   xml += `  </url>\n`;
 }
