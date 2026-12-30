@@ -11,7 +11,7 @@ const BrandStory = () => {
         <div className="flex flex-col justify-center px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <p className="eyebrow mb-4">Our Philosophy</p>
           <h2 className="font-heading text-3xl font-bold uppercase tracking-[0.04em] text-foreground md:text-4xl">
-            We are DidehLabs
+            We are didehLabs
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
             We believe technology should make organisations more capable. So we begin by asking what is stopping yours from operating better and growing.

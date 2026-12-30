@@ -9,9 +9,18 @@ const NAV = [
   { label: 'About', href: '#about' },
   { label: 'Challenges', href: '#who' },
   { label: 'Our Story', href: '#history' },
+  { label: 'Case Studies', href: '/case-studies/' },
 ] as const
 
 const scrollTo = (href: string) => {
+  if (href.startsWith('/')) {
+    window.location.href = href
+    return
+  }
+  if (window.location.pathname !== '/') {
+    window.location.href = `/${href}`
+    return
+  }
   document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' })
 }
 

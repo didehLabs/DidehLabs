@@ -5,8 +5,14 @@ const site = JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/data/site.
 const baseUrl = site.url;
 const today = new Date().toISOString().split("T")[0];
 
-// Single-page site: one canonical URL. Add new routes here as the site grows.
+// Public canonical routes. Keep this list aligned with the built site and llms.txt.
 const pages = [
+  {
+    url: "/case-studies/",
+    changefreq: "monthly",
+    priority: "0.8",
+    images: [],
+  },
   {
     url: "/",
     changefreq: "weekly",

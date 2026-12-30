@@ -39,7 +39,7 @@ function seoPlugin(): Plugin {
       '@type': 'ProfessionalService',
       '@id': `${u}/#organization`,
       name: site.name,
-      alternateName: 'DidehLabs',
+      alternateName: 'didehLabs',
       url: `${u}/`,
       description: site.description,
       slogan: site.tagline,
@@ -151,9 +151,30 @@ function seoPlugin(): Plugin {
       </main>
     </noscript>`
 
+  const caseStudiesGraph = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Case Studies | didehLabs',
+    description: 'Honest case studies showing implemented work, workflow analysis and clearly separated explorations.',
+    url: `${u}/case-studies/`,
+    isPartOf: { '@id': `${u}/#website` },
+    about: { '@id': `${u}/#organization` },
+    publisher: { '@id': `${u}/#organization` },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, item: { '@type': 'CreativeWork', name: 'LAN — Website and content operations', description: 'Website experience, navigation, Sanity CMS content operations, forms, publishing, event updates and team enablement.' } },
+        { '@type': 'ListItem', position: 2, item: { '@type': 'CreativeWork', name: 'BC Kash — Reporting workflow analysis', description: 'Analysis of a recurring microfinance reporting workflow, with digitisation opportunities distinguished from unimplemented automation proposals.' } },
+      ],
+    },
+  }
+
   return {
     name: 'didehlabs-seo',
-    transformIndexHtml(html) {
+    transformIndexHtml(html, ctx) {
+      if (ctx.path.includes('/case-studies/')) {
+        return html.replace('<!--CASE_STUDIES_JSONLD-->', `<script type="application/ld+json">${JSON.stringify(caseStudiesGraph)}</script>`)
+      }
       return html.replace('<!--SEO_JSONLD-->', jsonLd).replace('<!--SEO_NOSCRIPT-->', noscript)
     },
   }
@@ -167,6 +188,14 @@ export default defineConfig({
     tailwindcss(),
     seoPlugin(),
   ],
+  build: {
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, 'index.html'),
+        caseStudies: path.resolve(__dirname, 'case-studies/index.html'),
+      },
+    },
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

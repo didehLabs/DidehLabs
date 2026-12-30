@@ -7,26 +7,27 @@ const Footer = () => {
     {
       title: 'Company',
       links: [
-        { label: 'About Team', href: '#about' },
-        { label: 'Services', href: '#services' },
-        { label: 'Process Workflow', href: '#how' },
+        { label: 'About Team', href: '/#about' },
+        { label: 'Services', href: '/#services' },
+        { label: 'Process Workflow', href: '/#how' },
       ],
     },
     {
       title: 'What we do',
       links: [
-        { label: 'Digital Infrastructure', href: '#services' },
-        { label: 'Process Digitisation', href: '#services' },
-        { label: 'Workflow Automation', href: '#services' },
-        { label: 'Business Systems & AI', href: '#services' },
+        { label: 'Digital Infrastructure', href: '/#services' },
+        { label: 'Process Digitisation', href: '/#services' },
+        { label: 'Workflow Automation', href: '/#services' },
+        { label: 'Business Systems & AI', href: '/#services' },
       ],
     },
     {
       title: 'Resources',
       links: [
-        { label: 'Problems we solve', href: '#who' },
-        { label: 'FAQ', href: '#faq' },
-        { label: 'Contact', href: '#contact' },
+        { label: 'Problems we solve', href: '/#who' },
+        { label: 'FAQ', href: '/#faq' },
+        { label: 'Case Studies', href: '/case-studies/' },
+        { label: 'Contact', href: '/#contact' },
         { label: 'Privacy Policy', href: '#' },
         { label: 'Terms of Service', href: '#' },
       ],

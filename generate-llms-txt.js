@@ -8,6 +8,13 @@ fs.mkdirSync(publicDir, { recursive: true });
 const summary = `${site.name} is a technology and transformation partner. We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.`;
 const services = site.services.map((s) => `- ${s.name}: ${s.description}`).join("\n");
 const contact = `- Website: ${site.url}/\n- Email: ${site.email}\n- WhatsApp: ${site.whatsapp}\n- Location: Lagos, Nigeria (remote-first)`;
+const caseStudies = `## Case studies
+
+### LAN — Website and content operations
+Implemented work included website structure, navigation and user-experience improvements; Sanity CMS content management and article publishing support; forms and event updates; and walkthroughs that supported independent routine content management. Operational tooling was explored as a possible next step, not represented as deployed. No traffic, conversion or revenue uplift is claimed without verified measurement.
+
+### BC Kash — Reporting workflow analysis
+Examined a recurring microfinance reporting workflow involving weekly records, quarter-based spreadsheets, aggregation and transfer of totals into reporting sheets. The work clarified the existing process and identified repetitive classification, aggregation and transfer steps as digitisation opportunities. A possible digital intake and backend automation approach was explored but not completed as a production integration. No deployment, time savings, error reduction or adoption outcome is claimed.`;
 
 const short = `# ${site.name}
 
@@ -22,6 +29,8 @@ const short = `# ${site.name}
 ## Services
 
 ${services}
+
+${caseStudies}
 
 ## Markets
 
@@ -45,6 +54,8 @@ We understand, diagnose, design, implement, enable and improve.
 ## Services
 
 ${services}
+
+${caseStudies}
 
 ## Industries
 

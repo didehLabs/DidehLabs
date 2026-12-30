@@ -3,15 +3,25 @@ import { Helmet } from 'react-helmet-async'
 
 interface SEOProps {
   title?: string
+  description?: string
+  canonical?: string
 }
 
-// All meta tags, Open Graph, Twitter cards and JSON-LD live in index.html (injected from
-// src/data/site.json at build time) so crawlers and social bots see them without running JavaScript.
-// This component only keeps the document title and language in sync at runtime.
-const SEO: React.FC<SEOProps> = ({ title = 'didehLabs | Technology. Systems. Transformation.' }) => (
+const SEO: React.FC<SEOProps> = ({
+  title = 'didehLabs | Technology. Systems. Transformation.',
+  description = 'We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.',
+  canonical = 'https://www.didehlabs.com.ng/',
+}) => (
   <Helmet>
     <html lang="en" />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
   </Helmet>
 )
 

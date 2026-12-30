@@ -20,7 +20,7 @@ const CTA = () => {
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
-                href="mailto:okonjedidiah5@gmail.com"
+                href="mailto:hello@didehlabs.com.ng"
                 className="btn-corporate px-8 text-center transition-transform duration-200 hover:scale-105"
               >
                 Discuss a challenge
@@ -37,14 +37,14 @@ const CTA = () => {
           </div>
           <div className="space-y-8 border-t border-border pt-10 md:border-l md:border-t-0 md:pl-12 md:pt-0">
             {[
-              { label: 'Email', value: 'okonjedidiah5@gmail.com' },
+              { label: 'Email', value: 'hello@didehlabs.com.ng' },
               { label: 'WhatsApp', value: '+234 7042932301' },
               { label: 'Response time', value: 'Within 24 hours' },
             ].map((row) => (
               <div key={row.label}>
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground">{row.label}</p>
                 {row.label === 'Email' ? (
-                  <a href="mailto:okonjedidiah5@gmail.com" className="mt-2 block font-heading text-lg font-semibold text-foreground hover:text-primary transition-colors">
+                  <a href="mailto:hello@didehlabs.com.ng" className="mt-2 block font-heading text-lg font-semibold text-foreground hover:text-primary transition-colors">
                     {row.value}
                   </a>
                 ) : row.label === 'WhatsApp' ? (
