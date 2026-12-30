@@ -56,7 +56,7 @@ const PeopleBand = () => {
             className="btn-corporate-outline min-w-[200px] border-white cursor-pointer"
             onClick={() => document.querySelector('#about')?.scrollIntoView({ behavior: 'smooth' })}
           >
-            Meet Team
+            Meet the founder
           </button>
         </motion.div>
       </div>
