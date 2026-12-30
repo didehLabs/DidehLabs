@@ -4,26 +4,37 @@
 
 ## Pages
 
-- [Home](https://www.didehlabs.com.ng/): We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
-- [Sitemap](https://www.didehlabs.com.ng/sitemap.xml): Machine-readable list of pages
-- [Full details for AI systems](https://www.didehlabs.com.ng/llms-full.txt): Services, markets, industries and FAQ
+- [Home](https://www.didehlabs.com.ng/): Our 2.0 positioning, capabilities and working process.
+- [Case studies](https://www.didehlabs.com.ng/case-studies/): Evidence-led examples of implemented work and workflow analysis.
+- [Sitemap](https://www.didehlabs.com.ng/sitemap.xml): Machine-readable list of canonical pages.
+- [Full details for AI systems](https://www.didehlabs.com.ng/llms-full.txt): Positioning, capabilities, case studies and contact details.
 
-## Services
+## Positioning
 
-- Digital infrastructure: Websites, web applications, content management, portals and integrations, with maintenance to keep them working.
-- Process digitisation: Move paper-based and scattered processes into structured digital forms, records and document workflows.
-- Workflow automation: Cut repetitive work with approvals, notifications, scheduled tasks, reporting and system integrations.
-- Business systems: Tools to manage customers, applications, cases, inventory and projects, with clear dashboards.
-- AI and intelligent solutions: Document understanding, knowledge search and assisted communication, where AI brings a real operational benefit.
-- Research and innovation: Feasibility studies and prototypes that test new approaches to complex problems.
+We transform how businesses work through technology. We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
 
-## Markets
+Our process: Understand → Diagnose → Design → Implement → Enable → Improve.
 
-United Arab Emirates, United Kingdom, Canada, Australia, United States, Nigeria
+## Capabilities
+
+- Digital infrastructure: Websites, web applications, content management, portals and integrations.
+- Process digitisation: Turn document-heavy and fragmented processes into structured digital forms, records and workflows.
+- Workflow automation and integration: Approvals, notifications, scheduled tasks, reporting and connected systems.
+- Business systems: Tools for customers, applications, cases, inventory, projects and operational visibility.
+- AI and intelligent solutions: Document understanding, knowledge search and assisted communication where AI offers a practical benefit.
+- Research and innovation: Feasibility studies and prototypes that test approaches to complex problems.
+
+## Case studies
+
+### LAN — Website and content operations
+Implemented work included website structure, navigation and user-experience improvements; Sanity CMS content management and article publishing support; forms and event updates; and walkthroughs supporting independent routine content management. Operational tooling was explored as a possible next step, not represented as deployed. No traffic, conversion or revenue uplift is claimed without verified measurement.
+
+### BC Kash — Reporting workflow analysis
+Examined a recurring microfinance reporting workflow involving weekly records, quarter-based spreadsheets, aggregation and transfer of totals into reporting sheets. The work clarified the process and identified repetitive classification, aggregation and transfer steps as digitisation opportunities. A possible digital intake and backend automation approach was explored but not completed as a production integration. No deployment, time savings, error reduction or adoption outcome is claimed.
 
 ## Contact
 
 - Website: https://www.didehlabs.com.ng/
-- Email: okonjedidiah5@gmail.com
+- Email: hello@didehlabs.com.ng
 - WhatsApp: https://wa.me/2347042932301
 - Location: Lagos, Nigeria (remote-first)

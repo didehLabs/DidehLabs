@@ -10,7 +10,7 @@ const BrandStory = () => {
       <div className="mx-auto grid max-w-[1600px] gap-0 lg:grid-cols-2">
         <div className="flex flex-col justify-center px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <p className="eyebrow mb-4">Our Philosophy</p>
-          <h2 className="font-heading text-3xl font-bold uppercase tracking-[0.04em] text-foreground md:text-4xl">
+          <h2 className="font-heading text-3xl font-bold normal-case tracking-[0.04em] text-foreground md:text-4xl">
             We are didehLabs
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-muted-foreground">

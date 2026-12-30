@@ -9,13 +9,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.didehlabs.com.ng/" />
     <image:image>
       <image:loc>https://www.didehlabs.com.ng/og-image.png</image:loc>
-      <image:title>didehLabs | AI Growth Intelligence for Local Businesses</image:title>
-      <image:caption>didehLabs uses AI to find the website problems costing local businesses customers, then fixes them: speed, booking, trust, SEO and mobile.</image:caption>
+      <image:title>didehLabs | Technology. Systems. Transformation.</image:title>
+      <image:caption>We transform how businesses work through technology: modernising operations, digitising processes, automating workflows and building intelligent systems.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.didehlabs.com.ng/favicon/android-chrome-512x512.png</image:loc>
       <image:title>didehLabs logo</image:title>
       <image:caption>didehLabs brand mark</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.didehlabs.com.ng/case-studies/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.didehlabs.com.ng/case-studies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.didehlabs.com.ng/case-studies/" />
   </url>
 </urlset>

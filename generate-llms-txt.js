@@ -23,6 +23,7 @@ const short = `# ${site.name}
 ## Pages
 
 - [Home](${site.url}/): ${site.description}
+- [Case studies](${site.url}/case-studies/): Honest examples of implemented work and workflow analysis
 - [Sitemap](${site.url}/sitemap.xml): Machine-readable list of pages
 - [Full details for AI systems](${site.url}/llms-full.txt): Services, markets, industries and FAQ
 

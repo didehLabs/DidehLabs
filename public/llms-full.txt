@@ -1,55 +1,72 @@
-# didehLabs
+# didehLabs — Full reference
 
-> didehLabs is a technology and transformation partner. We help organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
+> didehLabs is an innovation and technology collective. We transform how businesses work through technology by helping organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
 
-## What we do
+## Company overview
 
-We understand, diagnose, design, implement, enable and improve.
+didehLabs begins with operational realities, not a predetermined technology stack. We work with organisations to understand how work happens, diagnose friction, design proportionate solutions, implement in manageable phases, enable the people using them and improve based on real use.
 
-## Services
+We distinguish delivered work from pilots, proposals and experiments. We do not claim outcomes that have not been verified.
 
-- Digital infrastructure: Websites, web applications, content management, portals and integrations, with maintenance to keep them working.
-- Process digitisation: Move paper-based and scattered processes into structured digital forms, records and document workflows.
-- Workflow automation: Cut repetitive work with approvals, notifications, scheduled tasks, reporting and system integrations.
-- Business systems: Tools to manage customers, applications, cases, inventory and projects, with clear dashboards.
-- AI and intelligent solutions: Document understanding, knowledge search and assisted communication, where AI brings a real operational benefit.
-- Research and innovation: Feasibility studies and prototypes that test new approaches to complex problems.
+## Capabilities
+
+- Digital infrastructure: Websites, web applications, content management, portals and integrations.
+- Process digitisation: Turn document-heavy and fragmented processes into structured digital forms, records and workflows.
+- Workflow automation and integration: Approvals, notifications, scheduled tasks, reporting and connected systems.
+- Business systems: Tools for customers, applications, cases, inventory, projects and operational visibility.
+- AI and intelligent solutions: Document understanding, knowledge search and assisted communication where AI offers a practical benefit.
+- Research and innovation: Feasibility studies and prototypes that test approaches to complex problems.
+
+## Working process
+
+1. Understand the organisation, its people, processes, tools, information and constraints.
+2. Diagnose bottlenecks, duplication, risk and avoidable manual effort.
+3. Design a better process and the smallest suitable solution.
+4. Implement in manageable phases, building, configuring or integrating systems as appropriate.
+5. Enable users through training, documentation and transition support.
+6. Improve based on usage, feedback and operational needs.
+
+## Case studies
+
+### LAN — Website and content operations
+
+**Focus:** Digital infrastructure and content operations.
+
+**Context:** The organisation needed its website and content operations to be easier to navigate, maintain and update.
+
+**Implemented work:** Website structure, navigation and user-experience improvements; Sanity CMS content management and article publishing support; forms and event updates; information organisation; and walkthroughs supporting independent routine content management.
+
+**Exploration:** Operational tooling was explored as a possible next step. It is not represented as a deployed system.
+
+**Evidence and outcomes:** The work established a more manageable content-publishing workflow and supported the team in handling routine updates. No traffic, conversion or revenue uplift is claimed because no verified measurement has been supplied.
+
+### BC Kash — Reporting workflow analysis
+
+**Focus:** Process digitisation and reporting operations.
+
+**Context:** A recurring microfinance reporting process involved weekly records, quarter-based spreadsheets, aggregation and transfer of totals into reporting sheets.
+
+**Work examined:** The existing weekly reporting sequence and its dependencies; the relationship between records, reporting periods, spreadsheet calculations and final entries; and repetitive classification, aggregation and transfer steps that could be candidates for process improvement.
+
+**Exploration:** A more structured digital workflow was considered, including digital intake, document handling, validation and automated calculations. A proposed Apps Script-to-backend integration was not completed as a production integration and is not described as live automation.
+
+**Evidence and outcomes:** The process and its digitisation opportunities were made clearer. No production deployment, time savings, error reduction or adoption outcome is claimed.
 
 ## Industries
 
-Businesses, Institutions
+Businesses and institutions.
 
 ## Markets
 
-United Arab Emirates, United Kingdom, Canada, Australia, United States, Nigeria. Based in Lagos, Nigeria; work is remote-first.
+Based in Lagos, Nigeria; works remotely. Specific service availability is discussed per engagement.
 
 ## Founder
 
 Jedidiah Okon, Founder & Full-Stack Engineer (https://jedidiahokon.netlify.app)
 
-## FAQ
-
-### What does didehLabs do?
-didehLabs is a technology and transformation partner. We work to understand how your organisation operates, then build or integrate the systems that help it work better.
-
-### Do you only build websites?
-No. Websites are part of our digital infrastructure work. We also digitise processes, automate workflows and build business systems.
-
-### How does an engagement start?
-With the problem. We learn how work happens today, identify the bottlenecks, and propose the smallest useful solution.
-
-### Do we have to replace our current tools?
-Not necessarily. Where it makes sense, we improve or connect what you already use.
-
-### What happens after launch?
-We train users, document the workflows and can stay on to maintain and improve the system.
-
-### Where are you based?
-Lagos, Nigeria. We work remotely.
-
 ## Contact
 
 - Website: https://www.didehlabs.com.ng/
-- Email: okonjedidiah5@gmail.com
+- Email: hello@didehlabs.com.ng
 - WhatsApp: https://wa.me/2347042932301
-- Location: Lagos, Nigeria (remote-first)
+- Location: Lagos, Nigeria
