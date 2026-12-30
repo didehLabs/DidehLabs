@@ -1,6 +1,6 @@
 # didehLabs — Full reference
 
-> didehLabs is an innovation and technology collective. We transform how businesses work through technology by helping organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
+> didehLabs is a technology and transformation partner. We transform how businesses work through technology by helping organisations modernise operations, digitise processes, automate workflows and build intelligent systems.
 
 ## Company overview
 
@@ -61,7 +61,7 @@ Based in Lagos, Nigeria; works remotely. Specific service availability is discus
 
 ## Founder
 
-Jedidiah Okon, Founder & Full-Stack Engineer (https://jedidiahokon.netlify.app)
+Jedidiah Okon, Founder & Full-Stack Developer (https://jedidiahokon.netlify.app)
 
 ## Contact
 
