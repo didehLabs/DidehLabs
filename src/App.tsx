@@ -1,4 +1,6 @@
 import CaseStudies from "@/components/CaseStudies";
+import LegalPage from "@/components/LegalPage";
+import CookieNotice from "@/components/CookieNotice";
 import {
   Navbar,
   Hero,
@@ -18,13 +20,27 @@ import {
 } from "@/components";
 
 const App = () => {
-  if (window.location.pathname.replace(/\/+$/, "") === "/case-studies") {
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+
+  if (path === "/case-studies") {
     return (
       <div className="relative z-[2] flex min-h-screen w-full flex-col overflow-x-hidden">
         <Navbar />
         <CaseStudies />
         <CTA />
         <Footer />
+        <CookieNotice />
+      </div>
+    );
+  }
+
+  if (path === "/privacy-policy" || path === "/terms") {
+    return (
+      <div className="relative z-[2] flex min-h-screen w-full flex-col overflow-x-hidden">
+        <Navbar />
+        <LegalPage />
+        <Footer />
+        <CookieNotice />
       </div>
     );
   }
@@ -49,6 +65,7 @@ const App = () => {
         <CTA />
       </main>
       <Footer />
+      <CookieNotice />
     </div>
   );
 };
