@@ -10,7 +10,6 @@ const CookieNotice = () => {
     <aside
       aria-label="Cookie and browser storage notice"
       className="fixed inset-x-3 bottom-3 z-[60] mx-auto flex max-w-3xl items-start gap-4 border border-border bg-background p-4 shadow-2xl sm:inset-x-6 sm:bottom-6 sm:p-5"
-      role="status"
     >
       <div className="min-w-0 flex-1">
         <p className="text-sm font-semibold text-foreground">Cookies and browser storage</p>
