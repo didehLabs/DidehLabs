@@ -2,10 +2,10 @@ import { motion } from 'framer-motion'
 import SectionHeading from './SectionHeading'
 
 const groups = [
-  { title: 'Manual work', items: ['Paper records', 'Repeated data entry', 'Slow reports'] },
-  { title: 'Disconnected tools', items: ['Systems that do not talk', 'Duplicate records'] },
-  { title: 'Scattered information', items: ['Files in many places', 'Hard-to-track approvals'] },
-  { title: 'Poor visibility', items: ['No clear dashboard', 'Unreliable reporting'] },
+  { title: 'Manual processes', items: ['Document-heavy workflows', 'Repeated data entry', 'Time-consuming reporting'] },
+  { title: 'Disconnected tools', items: ['Systems that do not communicate', 'Duplicate or inconsistent records', 'Manual handoffs between tools'] },
+  { title: 'Scattered information', items: ['Information spread across multiple locations', 'Difficult-to-track approvals', 'No single source of truth'] },
+  { title: 'Poor visibility', items: ['Limited view of operational performance', 'Delayed or unreliable reporting', 'Bottlenecks that are hard to identify'] },
 ]
 
 const WhoWeHelp = () => {
@@ -15,7 +15,7 @@ const WhoWeHelp = () => {
         <SectionHeading
           subtitle="The problem"
           title="What is stopping your organisation from working better?"
-          description="Most organisations do not start with a technical brief. They start with friction like this."
+          description="Most organisations do not start with a technical brief. They start with operational friction that slows people down and makes work harder to manage."
           centered
         />
         <motion.div
