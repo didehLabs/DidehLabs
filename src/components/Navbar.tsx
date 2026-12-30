@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence, useScroll, useMotionValueEvent } from 'framer-motion'
-import { Menu, X, ChevronDown, Search } from 'lucide-react'
+import { Menu, X, ChevronDown } from 'lucide-react'
 import ThemeToggle from './ThemeToggle'
 
 const NAV = [
@@ -101,13 +101,7 @@ const Navbar = () => {
           </nav>
 
           <div className="flex items-center gap-1.5 sm:gap-2">
-            <button
-              type="button"
-              className="hidden h-10 w-10 items-center justify-center text-[#30454C] transition hover:bg-muted lg:flex dark:text-white dark:hover:bg-white/10 cursor-pointer"
-              aria-label="Search"
-            >
-              <Search className="h-[18px] w-[18px]" strokeWidth={2} />
-            </button>
+
             <ThemeToggle />
             <button
               type="button"
