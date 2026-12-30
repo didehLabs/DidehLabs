@@ -1,7 +1,13 @@
 import { motion } from 'framer-motion'
 
 const HERO_IMG =
-  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=2400&q=80'
+  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1920&q=75'
+const HERO_SRC_SET = [
+  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=640&q=70 640w',
+  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=960&q=72 960w',
+  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1280&q=75 1280w',
+  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1920&q=75 1920w',
+].join(', ')
 
 const Hero = () => {
   return (
@@ -9,7 +15,9 @@ const Hero = () => {
       <div className="absolute inset-0">
         <img
           src={HERO_IMG}
-          alt="Code on a screen"
+          alt="Technology infrastructure and digital systems"
+          srcSet={HERO_SRC_SET}
+          sizes="100vw"
           className="h-full w-full object-cover"
           fetchPriority="high"
           decoding="async"
