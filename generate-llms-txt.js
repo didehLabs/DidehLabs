@@ -11,10 +11,28 @@ const contact = `- Website: ${site.url}/\n- Email: ${site.email}\n- WhatsApp: ${
 const caseStudies = `## Case studies
 
 ### LAN — Website and content operations
-Implemented work included website structure, navigation and user-experience improvements; Sanity CMS content management and article publishing support; forms and event updates; and walkthroughs that supported independent routine content management. Operational tooling was explored as a possible next step, not represented as deployed. No traffic, conversion or revenue uplift is claimed without verified measurement.
+
+**Focus:** Digital infrastructure and content operations.
+
+**Context and challenge:** The organisation needed its website and content operations to be easier to navigate, maintain and update, including after the initial website work.
+
+**Implemented work:** Website structure, navigation and user-experience improvements; Sanity CMS content management and article publishing support; forms and event updates; information organisation; and walkthroughs supporting independent routine content management.
+
+**Lessons learned:** A website handover is incomplete if routine updates still depend entirely on the original developer. Content tools create value when the people responsible for publishing can use them. Operational tooling should follow a clear understanding of recurring needs and must not be presented as delivered merely because it was discussed.
+
+**Exploration and outcomes:** Operational tooling was explored as a possible next step, not deployed. The work established a more manageable content-publishing workflow. No traffic, conversion or revenue uplift is claimed without verified measurement.
 
 ### BC Kash — Reporting workflow analysis
-Examined a recurring microfinance reporting workflow involving weekly records, quarter-based spreadsheets, aggregation and transfer of totals into reporting sheets. The work clarified the existing process and identified repetitive classification, aggregation and transfer steps as digitisation opportunities. A possible digital intake and backend automation approach was explored but not completed as a production integration. No deployment, time savings, error reduction or adoption outcome is claimed.`;
+
+**Focus:** Process digitisation and reporting operations.
+
+**Context and challenge:** Weekly records had to be assigned to the correct reporting period, figures aggregated across spreadsheet columns, and totals transferred into the appropriate quarter-based report. Automating individual steps without preserving and validating those rules could produce incorrect reports.
+
+**Work examined:** The existing weekly reporting sequence and dependencies; the relationship between records, reporting periods, spreadsheet calculations and final entries; and repetitive classification, aggregation and transfer steps that could be candidates for process improvement.
+
+**Lessons learned:** Understand reporting rules and exceptions before automating. Data quality, reporting-period rules and source-document completeness are prerequisites for dependable automated reporting. A proposed integration is not an operational solution: it must be built, tested against real reporting cycles, accepted by users and monitored. When implementation is not completed, state that plainly and do not imply benefits that have not been realised.
+
+**Exploration and outcomes:** Digital intake, document handling, validation and automated calculations were considered. A proposed Apps Script-to-backend integration was not completed, so the manual workflow remained in place. No production deployment, time savings, error reduction or adoption outcome is claimed.`;
 
 const short = `# ${site.name}
 
