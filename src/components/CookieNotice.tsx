@@ -33,7 +33,7 @@ const CookieNotice = () => {
       <div className="min-w-0 flex-1">
         <p className="text-sm font-semibold text-foreground">Cookies and browser storage</p>
         <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-          We use necessary browser storage to remember your display theme. We do not currently use analytics or advertising cookies.
+          We use necessary browser storage to remember your display theme and notice dismissal. We do not currently use analytics or advertising cookies.
           <a href="/privacy-policy/#cookies" className="ml-1 font-semibold text-primary underline underline-offset-2">Read our notice</a>.
         </p>
       </div>
