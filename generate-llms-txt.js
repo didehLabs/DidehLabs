@@ -26,13 +26,13 @@ const caseStudies = `## Case studies
 
 **Focus:** Process digitisation and reporting operations.
 
-**Context and challenge:** Weekly records had to be assigned to the correct reporting period, figures aggregated across spreadsheet columns, and totals transferred into the appropriate quarter-based report. Automating individual steps without preserving and validating those rules could produce incorrect reports.
+**Context and challenge:** The reporting workflow involved weekly records, quarter-based spreadsheets, aggregation across columns and the transfer of totals into reporting sheets. The technical opportunity was clear, but BC Kash operates across multiple branches in different states. Introducing a new reporting process therefore depended on coordination and adoption across a distributed organisation, not just building the software. That organisation-wide adoption was the main constraint, and the proposed workflow did not progress into a full rollout.
 
 **Work examined:** The existing weekly reporting sequence and dependencies; the relationship between records, reporting periods, spreadsheet calculations and final entries; and repetitive classification, aggregation and transfer steps that could be candidates for process improvement.
 
-**Lessons learned:** Understand reporting rules and exceptions before automating. Data quality, reporting-period rules and source-document completeness are prerequisites for dependable automated reporting. A proposed integration is not an operational solution: it must be built, tested against real reporting cycles, accepted by users and monitored. When implementation is not completed, state that plainly and do not imply benefits that have not been realised.
+**Lessons learned:** In a multi-branch organisation, a process change succeeds only when the people expected to use it can adopt it consistently across locations. Change management is part of the solution: branch-level engagement, clear ownership, practical training and leadership alignment need to be planned alongside the technology. A phased pilot can help validate the workflow, surface local differences and build confidence before a wider rollout. Technical feasibility is not the same as operational adoption. Be transparent when an initiative does not reach rollout, and do not claim benefits that users have not realised.
 
-**Exploration and outcomes:** Digital intake, document handling, validation and automated calculations were considered. A proposed Apps Script-to-backend integration was not completed, so the manual workflow remained in place. No production deployment, time savings, error reduction or adoption outcome is claimed.`;
+**Exploration and outcomes:** Digital intake, document handling, validation and automated calculations were considered. The proposed approach did not reach organisation-wide rollout because adoption and coordination across branches remained the main constraints; the existing manual reporting process remained in use. No production rollout, time savings or error reduction is claimed.`;
 
 const short = `# ${site.name}
 
