@@ -8,8 +8,6 @@ const groups = [
   { title: 'Poor visibility', items: ['No clear dashboard', 'Unreliable reporting'] },
 ]
 
-const markets = ['United Arab Emirates', 'United Kingdom', 'Canada', 'Australia', 'United States', 'Nigeria']
-
 const WhoWeHelp = () => {
   return (
     <section id="who" className="section-y border-b border-border bg-muted/40">
@@ -41,16 +39,6 @@ const WhoWeHelp = () => {
             </div>
           ))}
         </motion.div>
-        <div className="mt-12 text-center">
-          <p className="eyebrow mb-4">Markets we scan</p>
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            {markets.map((m) => (
-              <span key={m} className="border border-border bg-card px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-foreground">
-                {m}
-              </span>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   )

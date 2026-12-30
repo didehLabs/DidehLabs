@@ -11,22 +11,9 @@ const team = [
     initials: 'JO',
     name: 'Jedidiah Okon',
     role: 'Founder & Full-Stack Engineer',
-    bio: "I'm Jedidiah Okon, founder of didehLabs. I lead the engineering behind the systems we design and build. Before didehLabs I shipped healthcare, fintech and EdTech platforms.",
+    bio: "I lead the engineering behind the systems didehLabs designs and builds. My work spans healthcare, fintech and education products, with a focus on turning operational needs into reliable software.",
     years: '4+',
-    specialty: 'AI & Full-Stack',
-    stack: [
-      "Python / Django",
-      "React / Next.js",
-      "Node.js",
-      "TypeScript",
-      "PostgreSQL",
-      "Firebase / Firestore",
-      "Playwright",
-      "Lighthouse API",
-      "Gemini / OpenAI",
-      "Tailwind CSS",
-      "GCP · Vercel · Heroku"
-    ],
+    specialty: 'Systems Engineering',
     portfolio: 'https://jedidiahokon.netlify.app',
     email: 'okonjedidiah5@gmail.com',
   },
@@ -35,19 +22,9 @@ const team = [
     image: '/waris.png',
     name: 'Derojuu',
     role: 'Full-Stack Engineer & Product Builder',
-    bio: "Odumbo Abdulwaris here. I turn ideas into production-ready products that scale, perform, and deliver real business value.",
+    bio: "Odumbo Abdulwaris builds and develops digital products, taking ideas through implementation with attention to reliability, performance and practical value.",
     years: '4+',
-    specialty: 'Full-Stack & AI',
-    stack: [
-      "TypeScript",
-      "React / Next.js",
-      "Node.js / Express",
-      "PostgreSQL / MySQL",
-      "GCP / Vercel",
-      "Zustand / Zod",
-      "Redis / WebSockets",
-      "AI Integrations"
-    ],
+    specialty: 'Product Engineering',
     portfolio: 'https://derojuu-portfolio.vercel.app',
     email: 'odumboabdulwaris@gmail.com',
   },
@@ -56,10 +33,9 @@ const team = [
     initials: 'UX',
     name: 'Creative Partner',
     role: 'UI/UX & Frontend Lead',
-    bio: 'Dedicated to designing stunning visual environments, conversion optimization, and immersive web experiences using modern frameworks like React, Next.js, and Framer Motion.',
+    bio: 'Shapes clear, usable interfaces and user journeys, translating product and operational requirements into thoughtful digital experiences.',
     years: '4+',
-    specialty: 'UI/UX Design',
-    stack: ["React/Next.js", "Framer Motion", "Tailwind CSS", "TypeScript", "Figma", "Vite"],
+    specialty: 'Experience Design',
     portfolio: '#',
     email: 'okonjedidiah5@gmail.com',
   },
@@ -228,19 +204,6 @@ const About = () => {
                       {member.bio}
                     </p>
 
-                    {/* Team Member Tech Stack Tags */}
-                    <div className="pt-2">
-                      <div className="flex flex-wrap gap-1.5">
-                        {member.stack.map((tag) => (
-                          <span
-                            key={tag}
-                            className="text-[9px] font-semibold px-2 py-1 border border-white/10 bg-white/5 text-white/75 rounded-sm"
-                          >
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
                   </div>
 
                   <div className="space-y-6">

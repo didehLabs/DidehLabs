@@ -10,7 +10,6 @@ import {
   BrandStory,
   Legacy,
   WhoWeHelp,
-  Materials,
   FAQ,
   CTA,
   Footer,
@@ -37,7 +36,6 @@ const App = () => {
       <PeopleBand />
       <BrandStory />
       <Legacy />
-      <Materials />
       <FAQ />
       <CTA />
       </main>

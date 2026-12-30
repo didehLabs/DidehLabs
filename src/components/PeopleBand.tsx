@@ -35,7 +35,7 @@ const PeopleBand = () => {
           transition={{ delay: 0.05 }}
           className="mx-auto mt-6 max-w-2xl text-lg text-white/80"
         >
-          We help owner-run businesses find and fix the digital leaks that lose them customers. Not sure what's broken? We'll show you.
+          Bring us the process that is slowing your organisation down. We will understand how it works today, identify what needs to change, and help design a practical system your people can adopt.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 14 }}
