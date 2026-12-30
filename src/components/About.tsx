@@ -15,7 +15,7 @@ const team = [
     years: '4+',
     specialty: 'Systems Engineering',
     portfolio: 'https://jedidiahokon.netlify.app',
-    email: 'okonjedidiah5@gmail.com',
+    email: 'hello@didehlabs.com.ng',
   },
   {
     id: 2,
@@ -37,7 +37,7 @@ const team = [
     years: '4+',
     specialty: 'Experience Design',
     portfolio: '#',
-    email: 'okonjedidiah5@gmail.com',
+    email: 'hello@didehlabs.com.ng',
   },
 ]
 

@@ -49,7 +49,7 @@ const Footer = () => {
                   className="h-full w-full object-contain rounded-md"
                 />
               </div>
-              <span className="font-heading text-xl font-bold uppercase tracking-[0.14em] sm:text-2xl">
+              <span className="font-heading text-xl font-bold normal-case tracking-[0.14em] sm:text-2xl">
                 dideh<span className="text-primary">Labs</span>
               </span>
             </div>

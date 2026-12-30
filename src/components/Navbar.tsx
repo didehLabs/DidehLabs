@@ -64,6 +64,10 @@ const Navbar = () => {
             className="flex min-w-0 shrink items-center gap-3 sm:gap-3.5"
             onClick={(e) => {
               e.preventDefault()
+              if (window.location.pathname !== '/') {
+                window.location.href = '/'
+                return
+              }
               window.scrollTo({ top: 0, behavior: 'smooth' })
             }}
           >
@@ -74,7 +78,7 @@ const Navbar = () => {
                 className="h-full w-full object-contain rounded-md"
               />
             </div>
-            <span className="font-heading text-base font-bold uppercase tracking-[0.14em] text-[#30454C] sm:text-lg dark:text-white">
+            <span className="font-heading text-base font-bold normal-case tracking-[0.14em] text-[#30454C] sm:text-lg dark:text-white">
               dideh<span className="text-primary">Labs</span>
             </span>
           </a>
