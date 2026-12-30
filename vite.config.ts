@@ -20,6 +20,7 @@ interface SiteData {
   markets: string[]
   industries: string[]
   faqs: { q: string; a: string }[]
+  socials: string[]
 }
 
 const escapeHtml = (s: string) =>
@@ -41,6 +42,7 @@ function seoPlugin(): Plugin {
       url: `${u}/`,
       description: site.description,
       slogan: site.tagline,
+      sameAs: site.socials,
       logo: { '@type': 'ImageObject', '@id': `${u}/#logo`, url: `${u}/favicon/android-chrome-512x512.png`, width: 512, height: 512 },
       image: `${u}/og-image.png`,
       email: site.email,
