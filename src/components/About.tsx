@@ -21,12 +21,12 @@ const About = () => {
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-10">
         <div className="mb-14 max-w-2xl">
-          <p className="eyebrow mb-4">The person behind the work</p>
+          <p className="eyebrow mb-4">Leadership</p>
           <h2 className="font-heading text-3xl font-bold uppercase tracking-[0.04em] text-foreground sm:text-4xl md:text-[2.75rem]">
             Meet the founder
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
-            didehLabs is founder-led. I work directly with clients to understand the challenge, shape the solution and lead delivery from the first conversation through implementation.
+            Meet the person guiding didehLabs' work in technology, systems and organisational transformation.
           </p>
         </div>
 
@@ -55,7 +55,7 @@ const About = () => {
                 I build digital products and practical business systems, bringing together frontend experiences, backend engineering and AI where they solve a real problem. Over the past three years, my work has spanned healthcare, fintech and education, with a consistent focus on turning complex needs into useful, dependable technology.
               </p>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                I keep didehLabs deliberately flexible. Each engagement starts with the actual scope; when a project needs specialist skills or additional delivery capacity, I bring in collaborators and assemble a project-specific team. That means the people involved are matched to the work, rather than presenting a permanent team roster that does not reflect how we currently operate.
+                At didehLabs, I bring a hands-on approach to understanding business challenges, shaping the right technical direction and maintaining a clear line of responsibility from discovery through delivery. The focus is always on building solutions that are thoughtfully engineered, practical to use and aligned with the organisation's goals.
               </p>
             </div>
 
