@@ -178,3 +178,26 @@
     animation: none;
   }
 }
+
+
+@layer components {
+  .legal-content > h2 {
+    @apply mt-10 border-b border-border pb-3 font-heading text-xl font-bold uppercase tracking-[0.03em] text-foreground sm:text-2xl;
+  }
+
+  .legal-content > p {
+    @apply mt-4 text-sm leading-7 text-muted-foreground sm:text-base;
+  }
+
+  .legal-content > ul {
+    @apply mt-4 list-disc space-y-2 pl-6 text-sm leading-7 text-muted-foreground sm:text-base;
+  }
+
+  .legal-content strong {
+    @apply font-semibold text-foreground;
+  }
+
+  .legal-content a {
+    overflow-wrap: anywhere;
+  }
+}
