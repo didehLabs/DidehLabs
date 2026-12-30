@@ -30,10 +30,10 @@ const BrandStory = () => {
         </p>
         <div className="mt-6 grid gap-6 border-t border-border pt-7 md:grid-cols-2 md:gap-12">
           <p className="text-base leading-relaxed text-muted-foreground md:text-lg">
-            That is why we start by understanding how your organisation works today: where work gets stuck, where information is fragmented, and which everyday processes make it harder to serve customers or grow.
+            We begin by understanding how your organisation operates, what your people need and where better systems can make a measurable difference. Whether the opportunity is modernising digital infrastructure, improving business processes, connecting workflows or applying AI, we focus on the challenges that matter to your organisation.
           </p>
           <p className="text-base leading-relaxed text-muted-foreground md:text-lg">
-            From there, we identify what is worth changing, design a practical response and build the technology around the people who will use it. We work in clear phases, so solutions can be adopted, improved and expanded as your organisation is ready.
+            Every engagement is guided by clear objectives, a considered plan and disciplined implementation. We bring strategy and engineering together to deliver dependable technology that fits the way your organisation works, earns the confidence of its users and creates a foundation for continued progress.
           </p>
         </div>
 
